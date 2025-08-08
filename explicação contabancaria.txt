@@ -1,0 +1,3 @@
+Eu criei uma class ContaBancaria para guardar os dados de uma conta com as variaveis nome do titular, número da conta e saldo.
+O saldo ficou como privado para não ser alterado fora da class e assim só dá para mudar usando os métodos Depositar e Sacar e o método ExibirDados mostra as informações da conta
+No Program  só controlo o menu e a interação com o usuário e só chamo os métodos quando precisa na perte do menu.
